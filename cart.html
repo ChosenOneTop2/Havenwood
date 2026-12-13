@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your cart — Havenwood</title>
+  <meta name="description" content="Review the pieces you have reserved from the Havenwood collection.">
+  <meta name="theme-color" content="#f6f1e8">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Manrope:wght@300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261214b">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Havenwood home">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span class="brand-name">Havenwood</span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="index.html#collections">Collections</a>
+        <a href="shop.html">Shop</a>
+        <a href="index.html#craft">Our craft</a>
+        <a href="index.html#showroom">Showroom</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        </button>
+        <a class="cart-btn is-current" href="cart.html">
+          Cart
+          <span class="cart-count" data-cart-count aria-live="polite">0</span>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head page-head--cart">
+      <div class="wrap page-head-copy">
+        <p class="eyebrow">Cart</p>
+        <h1>Your cart.</h1>
+        <p class="lede" data-cart-lede>Nothing here yet. The collection is waiting.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="wrap cart-layout" data-cart-root>
+        <div class="cart-main">
+          <div class="cart-items" data-cart-items></div>
+
+          <div class="cart-empty" data-cart-empty hidden>
+            <p class="cart-empty-mark" aria-hidden="true">H</p>
+            <h2>Your cart is empty.</h2>
+            <p>Start with a chair, a table, or the piece you keep coming back to.</p>
+            <a class="btn btn-solid" href="shop.html">Browse the shop</a>
+          </div>
+        </div>
+
+        <aside class="cart-summary" data-cart-summary aria-label="Order summary">
+          <h2>Order summary</h2>
+          <dl>
+            <div class="summary-row">
+              <dt>Subtotal</dt>
+              <dd data-cart-subtotal>₦0</dd>
+            </div>
+            <div class="summary-row">
+              <dt>Delivery</dt>
+              <dd>Free within Lagos</dd>
+            </div>
+            <div class="summary-row summary-row--total">
+              <dt>Total</dt>
+              <dd data-cart-total>₦0</dd>
+            </div>
+          </dl>
+          <button class="btn btn-solid cart-checkout" type="button" data-checkout>Checkout</button>
+          <p class="cart-note">Demo storefront — checkout is disabled and no payment is taken.</p>
+          <a class="text-link cart-continue" href="shop.html">Continue shopping</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          <span class="brand-name">Havenwood</span>
+        </a>
+        <p>Considered furniture, made by hand in Lagos. Built to be lived with, then handed down.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="shop.html">All pieces</a></li>
+          <li><a href="shop.html#products">New in</a></li>
+          <li><a href="index.html#craft">Our craft</a></li>
+          <li><a href="index.html#showroom">Showroom</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="index.html#showroom">Delivery</a></li>
+          <li><a href="index.html#showroom">Returns</a></li>
+          <li><a href="index.html#showroom">Care guide</a></li>
+          <li><a href="mailto:hello@havenwood.ng">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-news">
+        <h3>Newsletter</h3>
+        <p>New pieces, workshop notes, nothing else.</p>
+        <form class="news-form" data-news-form novalidate>
+          <label class="sr-only" for="news-email">Email address</label>
+          <input id="news-email" name="email" type="email" placeholder="you@email.com" required>
+          <button type="submit" aria-label="Subscribe">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+        <p class="news-note" data-news-note role="status"></p>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <p>© <span data-year>2026</span> Havenwood. All rights reserved.</p>
+      <p>Made in Lagos, Nigeria.</p>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="js/catalog.js?v=20261214a" defer></script>
+  <script src="js/main.js?v=20261214a" defer></script>
+</body>
+</html>
+

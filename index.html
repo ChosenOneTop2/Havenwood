@@ -1,315 +1,283 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Havenwood — Considered furniture, made in Lagos</title>
+  <meta name="description" content="Havenwood makes solid oak and walnut furniture in Lagos. Honest joinery, quiet shapes, built to be handed down.">
+  <meta name="theme-color" content="#f6f1e8">
+  <meta property="og:title" content="Havenwood — Considered furniture, made in Lagos">
+  <meta property="og:description" content="Solid timber, honest joinery, and shapes that stay quiet in a room.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero-living.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Manrope:wght@300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261214b">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- font awesome cdn link -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
+  <header class="site-header" data-header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Havenwood home">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span class="brand-name">Havenwood</span>
+      </a>
 
-    <!-- custom css file link -->
-    <link rel="stylesheet" href="style.css" />
-
-    <!-- custom css file link 2-->
-    <link rel="stylesheet" href="style2.css" />
-
-    <title>E-commerce website</title>
-  </head>
-
-  <body>
-    <header>
-      <div class="logo">
-        <img src="images/Frame 168.png" alt="" />
-        Furniro
-      </div>
-
-      <nav class="navbar">
-        <a class="active" href="#home">home</a>
-        <a href="#shop">shop</a>
-        <a href="#about">about</a>
-        <a href="#contact">contact</a>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="#collections">Collections</a>
+        <a href="#shop">Shop</a>
+        <a href="#craft">Our craft</a>
+        <a href="#showroom">Showroom</a>
       </nav>
 
-      <div class="icons">
-        <i class="fas fa-search" id="1bars"></i>
-        <a href="#" class="fas fa-heart"></a>
-        <a href="#" class="fas fa-shopping-cart"></a>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        </button>
+        <a class="cart-btn" href="cart.html">
+          Cart
+          <span class="cart-count" data-cart-count aria-live="polite">0</span>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
       </div>
-    </header>
-    <section class="home" id="home">
-      <div class="image-group">
-        <img
-          class="wall-img"
-          src="images/scandinavian-interior-mockup-wall-decal-background 1 (1).png"
-          alt=""
-        />
-        <div class="Arrival-div">
-          <div class="text-container">
-            <h2 class="text-less">New Arrival</h2>
-            <h1 class="text-main">Discover Our New Collection</h1>
-            <h2 class="text-less">
-              Lorem ipsum dolar sit amet, consectetur adipiscing elit. Ut elit
-              tellus, lucus nec ullamcorper mattis.
-            </h2>
-            <button href="#" class="primary-button">Buy Now</button>
-          </div>
-        </div>
-      </div>
-    </section>
+    </div>
+  </header>
 
-    <section class="range" id="range">
-      <div class="range-group">
-        <h1 class="Browse">Browse The Range</h1>
-        <h3 class="Lorem">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit
-        </h3>
-        <div class="range-container">
-          <div class="range-dining">
-            <div class="dining-img">
-              <img
-                class="living-room"
-                src="images/Image-living room2.png"
-                alt=""
-              />
-            </div>
-            <h2 class="range-text">Dining</h2>
-          </div>
-          <div class="range-living">
-            <div class="living-img">
-              <img
-                class="living-room"
-                src="images/Image-living room.png"
-                alt=""
-              />
-            </div>
-            <h2 class="range-text">Living</h2>
-          </div>
-          <div class="range-bedroom">
-            <div class="bedroom-img">
-              <img
-                class="living-room"
-                src="images/Image-living room3.png"
-                alt=""
-              />
-            </div>
-            <h2 class="range-text">Bedroom</h2>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="product" id="product">
-      <h1 class="Sub-heading">Our Products</h1>
-      <div class="product-container">
-        <div class="product-card">
-          <div class="product-image">
-            <img src="images/product-1.png" class="product-thumb" alt="" />
-            <span class="discount-tag">-30%</span>
-          </div>
-          <div class="product-info">
-            <h3 class="product-sylth">Syltherine</h3>
-            <p class="product-short-description">stylish cafe chair</p>
-            <span class="price">Rp 2.500.000</span
-            ><span class="actual-price">Rp 3.500.000</span>
-          </div>
-        </div>
-        <div class="product-card">
-          <div class="product-image">
-            <img src="images/product-4.png" class="product-thumb" alt="" />
-          </div>
-          <div class="product-info">
-            <h3 class="product-sylth">Leviosa</h3>
-            <p class="product-short-description">stylish cafe chair</p>
-            <span class="price">Rp 2.500.000</span>
-          </div>
-        </div>
-
-        <div class="product-card">
-          <div class="product-image">
-            <img src="images/product-2.png" class="product-thumb" alt="" />
-            <span class="discount-tag">-50%</span>
-          </div>
-          <div class="product-info">
-            <h3 class="product-sylth">Lolito</h3>
-            <p class="product-short-description">Luxury big sofa</p>
-            <span class="price">Rp 7.000.000</span
-            ><span class="actual-price">Rp 14.000.000</span>
-          </div>
-        </div>
-
-        <div class="product-card">
-          <div class="product-image">
-            <img src="images/product-3.png" class="product-thumb" alt="" />
-            <span class="New-tag">New</span>
-          </div>
-          <div class="product-info">
-            <h3 class="product-sylth">Respira</h3>
-            <p class="product-short-description">Outdoor balcony and stool</p>
-            <span class="price">Rp 500.000</span>
-          </div>
-        </div>
-
-        <div class="product-card">
-          <div class="product-image">
-            <img src="images/product-5.png" class="product-thumb" alt="" />
-          </div>
-          <div class="product-info">
-            <h3 class="product-sylth">Grifo</h3>
-            <p class="product-short-description">Night lamp</p>
-            <span class="price">Rp 1.500.000</span>
-          </div>
-        </div>
-
-        <div class="product-card">
-          <div class="product-image">
-            <img src="images/product-6.png" class="product-thumb" alt="" />
-            <span class="New-tag">New</span>
-          </div>
-          <div class="product-info">
-            <h3 class="product-sylth">Muggo</h3>
-            <p class="product-short-description">Small mug</p>
-            <span class="price">Rp 150.000</span>
-          </div>
-        </div>
-
-        <div class="product-card">
-          <div class="product-image">
-            <img src="images/product-7.png" class="product-thumb" alt="" />
-            <span class="discount-tag">-50%</span>
-          </div>
-          <div class="product-info">
-            <h3 class="product-sylth">Pingky</h3>
-            <p class="product-short-description">Cute bed set</p>
-            <span class="price">Rp 7.000.000</span
-            ><span class="actual-price">Rp 14.000.000</span>
-          </div>
-        </div>
-
-        <div class="product-card">
-          <div class="product-image">
-            <img src="images/product-8.png" class="product-thumb" alt="" />
-            <span class="New-tag">New</span>
-          </div>
-          <div class="product-info">
-            <h3 class="product-sylth">Potty</h3>
-            <p class="product-short-description">Minimalist flower pot</p>
-            <span class="price">Rp 500.000</span>
-          </div>
-        </div>
-      </div>
-      <div class="more-button">
-        <button href="#" class="product-button">Show More</button>
-      </div>
-    </section>
-
-    <section class="rooms" id="rooms">
-      <div class="rooms-container">
-        <div class="rooms-text">
-          <h1 class="title">50+ Beautiful rooms inspiration</h1>
-          <p class="rooms-main">
-            our designer already made alot of beutiful prototype rooms that
-            inspire you
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Lagos · Established 2019</p>
+          <h1>Furniture that <em>earns</em> its place.</h1>
+          <p class="lede">
+            Solid timber, honest joinery, and shapes that stay quiet in a room.
+            Made by hand in Lagos, built to be handed down.
           </p>
-          <div class="room-button">
-            <button href="#" class="room1-button">Explore More</button>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#shop">Shop the collection</a>
+            <a class="btn btn-ghost" href="#showroom">Visit the showroom</a>
           </div>
-        </div>
-        <div class="room1-image">
-          <img src="images/Room 1.png" class="product-image1" alt="" />
-          <div class="rooms-div">
-            <p class="product-room-description">01 --- Bed Room</p>
-            <h2 class="product-piece">Inner Piece</h2>
-          </div>
-          <button class="room1-right">
-            <p class="room1-text">-</p>
-            <div class="room-right"></div>
-          </button>
-        </div>
-        <div class="room2-image">
-          <img src="images/Room 2.png" class="product-image2" alt="" />
-          <button class="arrow-button">
-            <div class="arrow-right"></div>
-          </button>
-          <div class="carousal-container">
-            <div class="carousal1-container">
-              <button class="carousal1-button">
-                <div class="carousal1-div"></div>
-              </button>
+          <dl class="hero-facts">
+            <div>
+              <dt>Lead time</dt>
+              <dd>4–6 weeks</dd>
             </div>
-            <button class="carousal2-button">
-              <div class="carousal2-div"></div>
-            </button>
-            <button class="carousal2-button">
-              <div class="carousal2-div"></div>
-            </button>
-            <button class="carousal2-button">
-              <div class="carousal2-div"></div>
-            </button>
-          </div>
+            <div>
+              <dt>Frame guarantee</dt>
+              <dd>10 years</dd>
+            </div>
+            <div>
+              <dt>Timber</dt>
+              <dd>Oak &amp; walnut</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media">
+          <img src="images/hero-living.jpg" alt="A cream sectional sofa and oak coffee table in a bright living room" width="1400" height="933">
+          <a class="hero-tag" href="#shop">
+            <span class="hero-tag-label">The Lowlands sofa</span>
+            <span class="hero-tag-price">From ₦2,950,000</span>
+            <span class="hero-tag-link">View piece</span>
+          </a>
         </div>
       </div>
     </section>
 
-    <section class="furniture" id="furniture">
-      <div class="furniture-group">
-        <h3 class="share">Share your setup with</h3>
-        <h1 class="furniro-furniture">#FurniroFurniture</h1>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Free delivery within Lagos</span><span class="ticker-dot">✳</span>
+        <span>10-year frame guarantee</span><span class="ticker-dot">✳</span>
+        <span>Made to order in 4–6 weeks</span><span class="ticker-dot">✳</span>
+        <span>Solid oak and walnut only</span><span class="ticker-dot">✳</span>
+        <span>Free delivery within Lagos</span><span class="ticker-dot">✳</span>
+        <span>10-year frame guarantee</span><span class="ticker-dot">✳</span>
+        <span>Made to order in 4–6 weeks</span><span class="ticker-dot">✳</span>
+        <span>Solid oak and walnut only</span><span class="ticker-dot">✳</span>
       </div>
-      <div class="furniture-container">
-        <div class="furniture-card">
-          <div class="furniture-image">
-            <img src="images/mansory.png" class="mansory" alt="" />
+    </div>
+
+    <section class="section collections" id="collections">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">01 — Collections</p>
+            <h2>Three ways into a room.</h2>
           </div>
+          <a class="text-link" href="#shop">Browse everything</a>
+        </div>
+
+        <div class="collection-grid">
+          <a class="collection-card" href="#shop">
+            <div class="collection-media">
+              <img src="images/cat-seating.jpg" alt="A green armchair with a walnut frame in a dark room" width="900" height="1200">
+            </div>
+            <div class="collection-meta">
+              <span class="collection-index">01</span>
+              <span class="collection-name">Seating</span>
+              <span class="collection-count">24 pieces</span>
+            </div>
+          </a>
+
+          <a class="collection-card collection-card--tables" href="#shop">
+            <div class="collection-media">
+              <img src="images/cat-tables.jpg" alt="An oak dining table with black chairs in a bright room" width="900" height="1200">
+            </div>
+            <div class="collection-meta">
+              <span class="collection-index">02</span>
+              <span class="collection-name">Tables</span>
+              <span class="collection-count">18 pieces</span>
+            </div>
+          </a>
+
+          <a class="collection-card" href="#shop">
+            <div class="collection-media">
+              <img src="images/cat-storage.jpg" alt="A walnut sideboard with a lamp and framed art on top" width="900" height="1200">
+            </div>
+            <div class="collection-meta">
+              <span class="collection-index">03</span>
+              <span class="collection-name">Storage</span>
+              <span class="collection-count">12 pieces</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <footer>
-      <div class="row">
-        <div class="col">
-          <h1 class="site-name">Furniro.</h1>
-          <p>400 University Drive Suite 200 Coral Gables.</p>
-          <p>FL 33134 USA</p>
+    <section class="section shop" id="shop">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">02 — Shop</p>
+            <h2>New in the workshop.</h2>
+          </div>
+          <a class="text-link" href="shop.html">View all products</a>
         </div>
-        <div class="col">
-          <h3>Links</h3>
-          <ul>
-            <li><a href="">Home</a></li>
-            <li><a href="">Shop</a></li>
-            <li><a href="">About</a></li>
-            <li><a href="">Contact</a></li>
+
+        <div class="product-grid" data-product-grid data-featured></div>
+      </div>
+    </section>
+
+    <section class="section craft" id="craft">
+      <div class="wrap craft-grid">
+        <div class="craft-media">
+          <img src="images/editorial-craft.jpg" alt="Chisels resting on a marked-up workbench in the workshop" width="1600" height="800" loading="lazy">
+          <p class="craft-caption">Mortise and tenon, cut by hand in our Surulere workshop.</p>
+        </div>
+        <div class="craft-copy">
+          <p class="eyebrow">03 — Our craft</p>
+          <h2>Built by hand.<br>Finished by patience.</h2>
+          <p>
+            Every frame is cut, joined and sanded in our Lagos workshop.
+            No particle board, no veneer pretending to be timber, no shortcuts
+            hidden under a cushion.
+          </p>
+          <p>
+            We finish with hardwax oil so the grain stays open and the piece
+            can be repaired rather than replaced. Ten years from now, it should
+            look like it has been lived with — because it has.
+          </p>
+          <ul class="craft-stats">
+            <li><strong>12</strong><span>makers in the workshop</span></li>
+            <li><strong>4–6</strong><span>weeks from order to delivery</span></li>
+            <li><strong>10</strong><span>year frame guarantee</span></li>
           </ul>
         </div>
-        <div class="col">
-          <h3>Help</h3>
-          <ul>
-            <li><a href="">Payment Options</a></li>
-            <li><a href="">Returns</a></li>
-            <li><a href="">Privacy Policies</a></li>
-          </ul>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="wrap">
+        <blockquote>
+          “The sofa arrived on a Friday. By Sunday nobody in the house wanted
+          to sit anywhere else.”
+        </blockquote>
+        <p class="quote-by">Ada O. — Ikoyi, Lagos</p>
+      </div>
+    </section>
+
+    <section class="section showroom" id="showroom">
+      <div class="wrap showroom-grid">
+        <div class="showroom-media">
+          <img src="images/showroom.jpg" alt="The Havenwood showroom with oak floors and tall windows" width="1400" height="900" loading="lazy">
         </div>
-        <div class="col">
-          <h3>Newsletter</h3>
-          <form>
-            <input
-              id="email"
-              type="email"
-              placeholder="Enter Your Email Address"
-              required
-            />
-            <button class="subscribe">
-              <div class="submit-button">SUBSCRIBE</div>
-            </button>
-          </form>
+        <div class="showroom-card">
+          <p class="eyebrow">04 — Showroom</p>
+          <h2>Come sit on it first.</h2>
+          <p>
+            Our showroom in Lekki holds the full collection, plus timber samples
+            and fabric swatches you can take home for a week.
+          </p>
+          <dl class="showroom-info">
+            <div><dt>Address</dt><dd>14 Admiralty Way, Lekki Phase 1, Lagos</dd></div>
+            <div><dt>Hours</dt><dd>Mon–Sat, 10:00–18:00</dd></div>
+            <div><dt>Appointments</dt><dd>hello@havenwood.ng · +234 801 234 5678</dd></div>
+          </dl>
+          <a class="btn btn-solid" href="mailto:hello@havenwood.ng">Book a visit</a>
         </div>
       </div>
-      <div class="copyright-wrapper">
-        <p>2023 furniro. All rights reverved</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          <span class="brand-name">Havenwood</span>
+        </a>
+        <p>Considered furniture, made by hand in Lagos. Built to be lived with, then handed down.</p>
       </div>
-    </footer>
-  </body>
+
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#shop">New in</a></li>
+          <li><a href="#craft">Our craft</a></li>
+          <li><a href="#showroom">Showroom</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="#showroom">Delivery</a></li>
+          <li><a href="#showroom">Returns</a></li>
+          <li><a href="#showroom">Care guide</a></li>
+          <li><a href="#showroom">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-news">
+        <h3>Newsletter</h3>
+        <p>New pieces, workshop notes, nothing else.</p>
+        <form class="news-form" data-news-form novalidate>
+          <label class="sr-only" for="news-email">Email address</label>
+          <input id="news-email" name="email" type="email" placeholder="you@email.com" required>
+          <button type="submit" aria-label="Subscribe">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+        <p class="news-note" data-news-note role="status"></p>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <p>© <span data-year>2026</span> Havenwood. All rights reserved.</p>
+      <p>Made in Lagos, Nigeria.</p>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="js/catalog.js?v=20261214a" defer></script>
+  <script src="js/main.js?v=20261214a" defer></script>
+</body>
 </html>
+

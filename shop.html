@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop all pieces — Havenwood</title>
+  <meta name="description" content="Shop the full Havenwood collection of solid oak and walnut furniture, made by hand in Lagos.">
+  <meta name="theme-color" content="#f6f1e8">
+  <meta property="og:title" content="Shop all pieces — Havenwood">
+  <meta property="og:description" content="Solid timber, honest joinery, and shapes that stay quiet in a room.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero-living.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Manrope:wght@300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261214b">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Havenwood home">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span class="brand-name">Havenwood</span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="index.html#collections">Collections</a>
+        <a class="is-current" href="shop.html">Shop</a>
+        <a href="index.html#craft">Our craft</a>
+        <a href="index.html#showroom">Showroom</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        </button>
+        <a class="cart-btn" href="cart.html">
+          Cart
+          <span class="cart-count" data-cart-count aria-live="polite">0</span>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap page-head-copy">
+        <p class="eyebrow">Shop — The full collection</p>
+        <h1>Every piece, <em>in one place.</em></h1>
+        <p class="lede">
+          Solid oak and walnut, cut and joined by hand in Surulere.
+          Most pieces are made to order in four to six weeks.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="products">
+      <div class="wrap">
+        <div class="shop-toolbar">
+          <div class="filters" role="group" aria-label="Filter products">
+            <button class="filter is-active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="seating">Seating</button>
+            <button class="filter" type="button" data-filter="tables">Tables</button>
+            <button class="filter" type="button" data-filter="storage">Storage</button>
+            <button class="filter" type="button" data-filter="beds">Beds</button>
+            <button class="filter" type="button" data-filter="lighting">Lighting</button>
+          </div>
+          <p class="shop-count" data-shop-count>12 pieces</p>
+        </div>
+
+        <div class="product-grid" data-product-grid></div>
+      </div>
+    </section>
+
+    <section class="shop-band">
+      <div class="wrap">
+        <div class="band-head">
+          <div>
+            <p class="eyebrow">The Havenwood promise</p>
+            <h2>Made once.<br>Looked after for years.</h2>
+          </div>
+          <p class="band-note">
+            Every order leaves the workshop with a care kit — hardwax oil,
+            a cloth, and the name of the maker who built it.
+          </p>
+        </div>
+
+        <div class="band-grid">
+          <article class="promise">
+            <div class="promise-top">
+              <span class="promise-index">01</span>
+              <span class="promise-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M2.5 6.5h10.5v10H2.5z"/><path d="M13 9.5h4.2L20.5 13v3.5H13"/><circle cx="6.5" cy="18" r="1.7"/><circle cx="17" cy="18" r="1.7"/></svg>
+              </span>
+            </div>
+            <h3>Delivery</h3>
+            <p>Free within Lagos. Nationwide delivery quoted at checkout.</p>
+          </article>
+
+          <article class="promise">
+            <div class="promise-top">
+              <span class="promise-index">02</span>
+              <span class="promise-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.2 2"/></svg>
+              </span>
+            </div>
+            <h3>Lead time</h3>
+            <p>Made to order in four to six weeks, then delivered by our own team.</p>
+          </article>
+
+          <article class="promise">
+            <div class="promise-top">
+              <span class="promise-index">03</span>
+              <span class="promise-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2.8l7 2.4v5.6c0 4.6-2.9 7.8-7 9.4-4.1-1.6-7-4.8-7-9.4V5.2z"/><path d="m8.8 11.8 2.2 2.2 4.4-4.4"/></svg>
+              </span>
+            </div>
+            <h3>Guarantee</h3>
+            <p>Ten years on every frame, with repairs handled in our workshop.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          <span class="brand-name">Havenwood</span>
+        </a>
+        <p>Considered furniture, made by hand in Lagos. Built to be lived with, then handed down.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="shop.html">All pieces</a></li>
+          <li><a href="shop.html#products">New in</a></li>
+          <li><a href="index.html#craft">Our craft</a></li>
+          <li><a href="index.html#showroom">Showroom</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="index.html#showroom">Delivery</a></li>
+          <li><a href="index.html#showroom">Returns</a></li>
+          <li><a href="index.html#showroom">Care guide</a></li>
+          <li><a href="mailto:hello@havenwood.ng">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-news">
+        <h3>Newsletter</h3>
+        <p>New pieces, workshop notes, nothing else.</p>
+        <form class="news-form" data-news-form novalidate>
+          <label class="sr-only" for="news-email">Email address</label>
+          <input id="news-email" name="email" type="email" placeholder="you@email.com" required>
+          <button type="submit" aria-label="Subscribe">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+        <p class="news-note" data-news-note role="status"></p>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <p>© <span data-year>2026</span> Havenwood. All rights reserved.</p>
+      <p>Made in Lagos, Nigeria.</p>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="js/catalog.js?v=20261214a" defer></script>
+  <script src="js/main.js?v=20261214a" defer></script>
+</body>
+</html>
+
